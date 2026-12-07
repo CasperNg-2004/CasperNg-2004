@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="48" viewBox="0 0 400 48">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=VT323&amp;display=swap');
+      .label {
+        font-family: 'VT323', 'Courier New', monospace;
+        font-size: 24px;
+        letter-spacing: 1.5px;
+        fill: #c9a8f7;
+      }
+    </style>
+  </defs>
+  <!-- outer background -->
+  <rect width="400" height="48" fill="#0f1119"/>
+  <!-- panel -->
+  <rect x="2" y="3" width="396" height="42" rx="4" fill="#231a33"/>
+  <!-- left accent bar -->
+  <rect x="2" y="3" width="3" height="42" fill="#7fe3e0"/>
+  <!-- text -->
+  <text class="label" x="18" y="31">INTERACTIVE WEBSITE</text>
+
+  <!-- pulsing pixel arrow -->
+  <g fill="#8a8a9e">
+    <g transform="translate(362 15)">
+      <rect x="0" y="0" width="3" height="3"/>
+      <rect x="3" y="3" width="3" height="3"/>
+      <rect x="6" y="6" width="3" height="3"/>
+      <rect x="9" y="9" width="3" height="3"/>
+      <rect x="6" y="12" width="3" height="3"/>
+      <rect x="3" y="15" width="3" height="3"/>
+      <rect x="0" y="18" width="3" height="3"/>
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="1.4s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate"
+        values="362 15; 366 15; 362 15" dur="1.4s" repeatCount="indefinite"/>
+    </g>
+  </g>
+</svg>

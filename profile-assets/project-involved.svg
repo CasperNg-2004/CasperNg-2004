@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="382" height="56" viewBox="0 0 382 56">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=VT323&amp;display=swap');
+      .label {
+        font-family: 'VT323', 'Courier New', monospace;
+        font-size: 30px;
+        letter-spacing: 1.5px;
+        fill: #c9a8f7;
+      }
+    </style>
+  </defs>
+  <!-- outer background -->
+  <rect width="382" height="56" fill="#0f1119"/>
+  <!-- panel -->
+  <rect x="2" y="6" width="360" height="44" rx="5" fill="#231a33"/>
+  <!-- left accent bar -->
+  <rect x="2" y="6" width="3" height="44" fill="#7fe3e0"/>
+  <!-- text -->
+  <text class="label" x="20" y="38">PROJECT INVOLVED</text>
+</svg>
