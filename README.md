@@ -39,9 +39,9 @@ I'm a final-year Bachelor of Computer Science student at **Universiti Tunku Abdu
     </td>
     <td width="50%" valign="top">
       <img src="./profile-assets/game-dev.svg" width="420" alt="Game development" />
-      <h3><a href="https://github.com/CasperNg-2004/Games">Turn-Based Battle Game ↗</a></h3>
-      <p>A Python turn-based battle game exploring game logic and interactive gameplay.</p>
-      <p><code>Python</code> <code>Game logic</code></p>
+      <h3><a href="https://github.com/OswaldLoh/Muat">Muat ↗</a></h3>
+      <p>A 3D interactive website that allow everyone to design their own room by integrating Hi3D to generate their own furniture.</p>
+      <p><code>TypeScript</code> <code>JavaScript</code> <code>SQL</code></p>
     </td>
   </tr>
   <tr>
