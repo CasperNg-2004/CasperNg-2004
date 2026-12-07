@@ -27,7 +27,7 @@ I'm a final-year Bachelor of Computer Science student at **Universiti Tunku Abdu
 
 <img src="./profile-assets/divider.svg" width="1000" alt="" />
 
-<h2><img src="./profile-assets/project-select.svg" width="360" alt="Project Select" /></h2>
+<h2><img src="./profile-assets/project-involved.svg" width="360" alt="Project Involved" /></h2>
 
 <table>
   <tr>
@@ -38,7 +38,7 @@ I'm a final-year Bachelor of Computer Science student at **Universiti Tunku Abdu
       <p><code>Python</code> <code>JavaScript</code> <code>Crawlee</code> <code>Playwright</code> <code>CLIP</code> <code>PaddleOCR</code></p>
     </td>
     <td width="50%" valign="top">
-      <img src="./profile-assets/game-dev.svg" width="420" alt="Game development" />
+      <img src="./profile-assets/interactive-website.svg" width="420" alt="Interactive Website" />
       <h3><a href="https://github.com/OswaldLoh/Muat">Muat ↗</a></h3>
       <p>A 3D interactive website that allow everyone to design their own room by integrating Hi3D to generate their own furniture.</p>
       <p><code>TypeScript</code> <code>JavaScript</code> <code>SQL</code></p>
