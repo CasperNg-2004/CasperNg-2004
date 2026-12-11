@@ -97,23 +97,12 @@ I'm happy to connect about data science and analytics opportunities, Python, or 
 
 
 <p align="center">
-  <a href="https://github.com/CasperNg-2004">
-    <img src="https://github-readme-stats.vercel.app/api?username=CasperNg-2004&amp;show_icons=true&amp;bg_color=1b1530&amp;title_color=ffd84d&amp;text_color=e9e2ff&amp;icon_color=7be1df&amp;border_color=7a5cc7" alt="Yin Hern's GitHub activity statistics" />
-  </a>
+  <img src="./profile-assets/stats.svg" width="480" alt="Player stats: stars, commits, pull requests, issues and public repositories" />
+  <img src="./profile-assets/languages.svg" width="480" alt="Skill tree: most-used languages in my repositories" />
 </p>
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=CasperNg-2004&amp;layout=compact&amp;langs_count=8&amp;bg_color=1b1530&amp;title_color=ffd84d&amp;text_color=e9e2ff&amp;border_color=7a5cc7"
-    alt="Most-used languages in my repositories"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com/?user=CasperNg-2004&amp;background=1B1530&amp;border=7A5CC7&amp;ring=FFD84D&amp;fire=FF6B8A&amp;currStreakLabel=FFD84D&amp;sideLabels=E9E2FF&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=AAA2C3"
-    alt="GitHub contribution streak"
-  />
+  <img src="./profile-assets/streak.svg" width="970" alt="Quest streak: total contributions, current streak and longest streak" />
 </p>
 
 <p align="center"><sub>▶ Thanks for visiting, player. Game saved.</sub></p>
